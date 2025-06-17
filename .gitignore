@@ -28,14 +28,11 @@ build/
 .DS_Store
 
 # VSCode
-.vscode/
 
 # Logs
 *.log
 
 # Environment variables
-.env
-.env.*
 
 # Python egg
 *.egg
@@ -67,3 +64,5 @@ pip-delete-this-directory.txt
 
 # others
 *.sqlite3
+config.bat
+node_modules
